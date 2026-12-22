@@ -1,0 +1,485 @@
+{
+  "title": "环岛车队",
+  "rules": {
+    "columnSize": 5,
+    "ringLimit": 5,
+    "launchInterval": 0.32,
+    "lapSeconds": 3.7,
+    "entrySeconds": 0.37,
+    "pushSeconds": 0.22,
+    "clearSeconds": 0.48,
+    "liftSeconds": 0.35,
+    "stallSeconds": 4
+  },
+  "economy": {
+    "coins": 200,
+    "hearts": 5,
+    "streak": 2,
+    "reward": 20,
+    "shareBonus": 100,
+    "entryLabel": 1
+  },
+  "tools": {
+    "move": 1,
+    "shuffle": 1,
+    "clear": 1,
+    "expand": 1
+  },
+  "colors": {
+    "G": [
+      "青柠绿",
+      "#93df25"
+    ],
+    "V": [
+      "紫罗兰",
+      "#9445ff"
+    ],
+    "M": [
+      "玫红",
+      "#fa36b9"
+    ],
+    "P": [
+      "浅粉",
+      "#ffa5b6"
+    ],
+    "R": [
+      "朱红",
+      "#f03930"
+    ],
+    "K": [
+      "石墨黑",
+      "#303950"
+    ],
+    "B": [
+      "钴蓝",
+      "#2360ef"
+    ],
+    "C": [
+      "湖蓝",
+      "#20c6ed"
+    ],
+    "E": [
+      "奶油白",
+      "#ffe4ac"
+    ],
+    "T": [
+      "栗棕",
+      "#a55b27"
+    ],
+    "Y": [
+      "金黄",
+      "#ffbe05"
+    ]
+  },
+  "levels": [
+    {
+      "id": 1,
+      "name": "暖场发车",
+      "scene": "park",
+      "board": [
+        "RRRR",
+        "CCC",
+        "YYYY",
+        "GGG",
+        "VVVV"
+      ],
+      "queues": [
+        "RG",
+        "CVG",
+        "YC"
+      ],
+      "lifts": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": 2,
+      "name": "接力停车",
+      "scene": "harbor",
+      "board": [
+        "RRRVV",
+        "CCCC",
+        "YYYGR",
+        "GGGR",
+        "VVV"
+      ],
+      "queues": [
+        "GBB",
+        "BBB",
+        "CYY"
+      ],
+      "lifts": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": 3,
+      "name": "神秘乘客",
+      "scene": "park",
+      "board": [
+        "CCcMY",
+        "VVvCG",
+        "GkVYR",
+        "RrGcK",
+        "YyYKK"
+      ],
+      "queues": [
+        "RMM",
+        "GgRM",
+        "VKM"
+      ],
+      "lifts": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": 4,
+      "name": "闸门初开",
+      "scene": "harbor",
+      "board": [
+        "KkkKV",
+        "RRrRK",
+        "GGGBV",
+        "BBbYR",
+        "CcCkR"
+      ],
+      "queues": [
+        "KByVkR",
+        "RGCRK",
+        "GCvRv"
+      ],
+      "lifts": [
+        [],
+        [
+          "YYYK"
+        ],
+        [],
+        [],
+        []
+      ],
+      "gates": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "name": "信号交替",
+      "scene": "park",
+      "board": [
+        "YyyRK",
+        "GGvyC",
+        "KkKKB",
+        "BBbBC",
+        "CcGMG"
+      ],
+      "queues": [
+        "YcvRBMC",
+        "CYgBCYM",
+        "BRMCyC"
+      ],
+      "lifts": [
+        [
+          "VvvB"
+        ],
+        [],
+        [],
+        [
+          "RRB"
+        ],
+        [
+          "MYY"
+        ]
+      ],
+      "gates": [
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "signals": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": 6,
+      "name": "双闸接力",
+      "scene": "harbor",
+      "board": [
+        "GGgeK",
+        "VVvVY",
+        "YyYcG",
+        "KKkER",
+        "EEeCB"
+      ],
+      "queues": [
+        "YgrVgKGKE",
+        "KRYVgEKE",
+        "VCByGkeK"
+      ],
+      "lifts": [
+        [
+          "RrE"
+        ],
+        [
+          "VVV"
+        ],
+        [
+          "CCG"
+        ],
+        [
+          "BbB",
+          "YYY"
+        ],
+        []
+      ],
+      "gates": [
+        1,
+        0,
+        0,
+        0,
+        3
+      ],
+      "signals": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": 7,
+      "name": "立体车库",
+      "scene": "park",
+      "board": [
+        "CCcVG",
+        "RryyG",
+        "KKkKM",
+        "VvKGP",
+        "MmmCR"
+      ],
+      "queues": [
+        "KCVyKmRVyCG",
+        "RVBkvYVCyC",
+        "MRGkmrCggY"
+      ],
+      "lifts": [
+        [
+          "BBB",
+          "RRR"
+        ],
+        [
+          "GMB"
+        ],
+        [
+          "YYP",
+          "VvG"
+        ],
+        [
+          "KgC"
+        ],
+        [
+          "PPPY",
+          "MM"
+        ]
+      ],
+      "gates": [
+        0,
+        2,
+        0,
+        4,
+        0
+      ],
+      "signals": [
+        0,
+        2,
+        1
+      ]
+    },
+    {
+      "id": 8,
+      "name": "潮汐车道",
+      "scene": "harbor",
+      "board": [
+        "YykCC",
+        "EeTgG",
+        "BBbBV",
+        "TtTKY",
+        "VvVtY"
+      ],
+      "queues": [
+        "BeyKebtgCkvRV",
+        "ECBTBYcGkVrR",
+        "VEcKebtCKRVK"
+      ],
+      "lifts": [
+        [
+          "YYY"
+        ],
+        [
+          "CRR",
+          "TYG",
+          "GgV"
+        ],
+        [
+          "GgG",
+          "VvV",
+          "CCR"
+        ],
+        [
+          "RRR",
+          "EEE"
+        ],
+        [
+          "KVV",
+          "BTK"
+        ]
+      ],
+      "gates": [
+        5,
+        0,
+        0,
+        2,
+        0
+      ],
+      "signals": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": 9,
+      "name": "窄环调度",
+      "scene": "park",
+      "board": [
+        "RrrRP",
+        "CcbBP",
+        "GggCP",
+        "EEeeG",
+        "MmMMY"
+      ],
+      "queues": [
+        "EcKyVVEMKYPEVCE",
+        "RCkVcEmBkpevCC",
+        "GYvGeMbKpyvyCY"
+      ],
+      "lifts": [
+        [
+          "PpB",
+          "CCR",
+          "KKE"
+        ],
+        [
+          "BBM",
+          "EER",
+          "YvC"
+        ],
+        [
+          "VcG",
+          "RRR",
+          "BBB"
+        ],
+        [
+          "KkK",
+          "GgC",
+          "MmE",
+          "PPV"
+        ],
+        [
+          "YyG"
+        ]
+      ],
+      "gates": [
+        0,
+        3,
+        0,
+        0,
+        6
+      ],
+      "signals": [
+        1,
+        1,
+        1
+      ],
+      "ringLimit": 4
+    },
+    {
+      "id": 10,
+      "name": "环岛大师",
+      "scene": "harbor",
+      "board": [
+        "CCcYP",
+        "MmmcY",
+        "YykkB",
+        "EEeEM",
+        "RrrTV"
+      ],
+      "queues": [
+        "CyGVtMeBCvGRTMcbB",
+        "EpkVMemCPvgKECmbB",
+        "MpbRvmEbCpGRKtEMC"
+      ],
+      "lifts": [
+        [
+          "KBB",
+          "MYY",
+          "CvV",
+          "TBE"
+        ],
+        [
+          "VyT",
+          "YYP",
+          "VkR",
+          "KkT"
+        ],
+        [
+          "BgG",
+          "BBC",
+          "RRM",
+          "EEC"
+        ],
+        [
+          "PpK",
+          "GGR",
+          "PGT",
+          "GcM"
+        ],
+        [
+          "TtE",
+          "EPB"
+        ]
+      ],
+      "gates": [
+        1,
+        0,
+        4,
+        0,
+        8
+      ],
+      "signals": [
+        1,
+        2,
+        1
+      ],
+      "ringLimit": 4
+    }
+  ]
+}

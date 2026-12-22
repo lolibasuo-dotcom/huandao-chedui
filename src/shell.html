@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#21395b">
+<meta name="description" content="三条车道，十关挑战。点击队首发车，凑齐五辆同色车消除。避开拥堵，挑战第十关的 130 辆车！">
+<meta property="og:title" content="环岛车队 · 进阶十关">
+<meta property="og:description" content="点击就能玩。你能不用道具通过第十关吗？">
+<meta property="og:image" content="https://lolibasuo-dotcom.github.io/huandao-chedui/cover.png">
+<link rel="icon" type="image/svg+xml" href="__ICON__">
+<title>环岛车队 · 进阶十关</title>
+<style>__STYLE__</style>
+</head>
+<body>
+<canvas id="world" aria-label="三维停车场"></canvas>
+<section id="home" aria-label="主界面">
+ <div class="home-figures">
+   <span aria-label="金币"><b data-icon="coin"></b><strong id="bank"></strong></span>
+   <button id="achievements" aria-label="通关进度"><b data-icon="trophy"></b><strong id="completed"></strong></button>
+ </div>
+ <div class="home-top">
+   <button class="round" id="homeHelp" aria-label="玩法说明" data-icon="help"></button>
+   <button class="round" id="homeSettings" aria-label="游戏设置" data-icon="gear"></button>
+ </div>
+ <div id="menu">
+   <h1 aria-label="环岛车队">__LOGO__</h1>
+   <div class="home-actions">
+     <button id="go">
+       <span id="startLevel"></span>
+       <strong id="startLabel">开始游戏</strong>
+       <b data-icon="go"></b>
+     </button>
+     <div class="home-sub">
+       <button id="selectLevel"><b data-icon="flag"></b>选关</button>
+       <button id="homeGarage"><b data-icon="garage"></b>车库</button>
+     </div>
+   </div>
+ </div>
+</section>
+<div id="hud" hidden>
+ <div class="logo"><i></i><em>环岛</em>车队</div>
+ <div class="wallet"><span><b data-icon="coin"></b><strong id="money"></strong></span><span><b data-icon="trophy"></b><strong id="rank"></strong></span></div>
+ <div class="top">
+   <button id="stage" title="切换关卡"><b data-icon="flag"></b><span id="level"></span><i></i></button>
+   <div class="meter"><div id="fill"></div><strong id="progress"></strong><strong id="remaining"></strong></div>
+ </div>
+ <div class="settings">
+   <button class="round" id="gameSettings" aria-label="游戏设置" data-icon="gear"></button>
+   <button class="round" id="help" aria-label="玩法说明" data-icon="help"></button>
+   <button class="round" id="pause" aria-label="暂停" data-icon="pause"></button>
+ </div>
+ <div class="side left">
+   <button id="garage"><b data-icon="garage"></b><span>车库</span></button>
+   <button id="theme"><b data-icon="map"></b><span>换景</span></button>
+ </div>
+ <div class="side right">
+   <button id="demo"><b data-icon="play"></b><span>演示</span></button>
+   <button id="restart"><b data-icon="again"></b><span>重开</span></button>
+ </div>
+ <button id="capacity" title="扩充环路车位"><b data-icon="car"></b><strong id="count"></strong><i data-icon="plus"></i></button>
+ <div id="locks"></div>
+ <div id="reserves"></div>
+ <div id="queue"><button aria-label="左队出车"></button><button aria-label="中队出车"></button><button aria-label="右队出车"></button></div>
+ <div id="hint">点击队首发车</div>
+ <div id="guide" hidden></div>
+ <button id="speed" hidden>演示 ×2</button>
+ <div id="belt">
+   <button data-tool="move" title="将环路上的一辆车移回队尾"><b data-icon="move"></b><span>移出</span><i></i></button>
+   <button data-tool="shuffle" title="打乱候车顺序"><b data-icon="shuffle"></b><span>刷新</span><i></i></button>
+   <button data-tool="clear" title="移除数量最多的可见颜色"><b data-icon="clear"></b><span>消色</span><i></i></button>
+ </div>
+</div>
+<section id="showroom" hidden>
+ <button class="round" id="back" aria-label="返回游戏" data-icon="back"></button>
+ <h1 id="carName"></h1><div id="caption">拖动旋转 · 点击色块换漆</div>
+ <div id="choose">
+  <div id="paints"></div>
+  <div id="switch"><button>拉力小钢炮</button><button>复古小巴</button><button>疾风跑车</button></div>
+  <button class="action" id="equip">使用这款车</button>
+ </div>
+</section>
+<div id="mask" hidden><section id="panel" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"></section></div>
+<div id="toast" role="status" hidden></div>
+<div id="boot"><b data-icon="car"></b>正在布置停车场…</div>
+<input type="file" id="file" accept=".xlsx,.json" hidden>
+<script>__SCRIPT__</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "huandao-chedui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/check.mjs",
+    "difficulty": "node tools/difficulty.mjs",
+    "replays": "node tools/replays.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.25.11",
+    "playwright-core": "1.56.1",
+    "three": "0.180.0"
+  }
+}

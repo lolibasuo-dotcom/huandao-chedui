@@ -1,0 +1,133 @@
+{
+  "title": "环岛车队",
+  "rules": {
+    "columnSize": 5,
+    "ringLimit": 5,
+    "launchInterval": 0.32,
+    "lapSeconds": 3.7,
+    "entrySeconds": 0.37,
+    "pushSeconds": 0.22,
+    "clearSeconds": 0.48,
+    "liftSeconds": 0.35,
+    "stallSeconds": 4
+  },
+  "economy": {
+    "coins": 200,
+    "hearts": 5,
+    "streak": 2,
+    "reward": 20,
+    "shareBonus": 100,
+    "entryLabel": 1
+  },
+  "tools": {
+    "move": 1,
+    "shuffle": 1,
+    "clear": 1,
+    "expand": 1
+  },
+  "colors": {
+    "G": [
+      "青柠绿",
+      "#93df25"
+    ],
+    "V": [
+      "紫罗兰",
+      "#9445ff"
+    ],
+    "M": [
+      "玫红",
+      "#fa36b9"
+    ],
+    "P": [
+      "浅粉",
+      "#ffa5b6"
+    ],
+    "R": [
+      "朱红",
+      "#f03930"
+    ],
+    "K": [
+      "石墨黑",
+      "#303950"
+    ],
+    "B": [
+      "钴蓝",
+      "#2360ef"
+    ],
+    "C": [
+      "湖蓝",
+      "#20c6ed"
+    ],
+    "E": [
+      "奶油白",
+      "#ffe4ac"
+    ],
+    "T": [
+      "栗棕",
+      "#a55b27"
+    ],
+    "Y": [
+      "金黄",
+      "#ffbe05"
+    ]
+  },
+  "levels": [
+    {
+      "id": 6,
+      "name": "缤纷环岛",
+      "scene": "park",
+      "board": [
+        "GpRgP",
+        "VbRvM",
+        "MrRpV",
+        "PmVpG",
+        "KbRkG"
+      ],
+      "queues": [
+        "GMKB",
+        "VKB",
+        "MKB"
+      ],
+      "lifts": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": 7,
+      "name": "立体车库",
+      "scene": "harbor",
+      "board": [
+        "CRCRK",
+        "ECCbR",
+        "KCkBR",
+        "BKCcE",
+        "RBKEK"
+      ],
+      "queues": [
+        "CCCbBBBBECBREkKETTTY",
+        "KcETECRRETCCKCTCbETY",
+        "CCCCBKTTEeRCRTtTBrRY"
+      ],
+      "lifts": [
+        [],
+        [
+          "CkEK",
+          "TYE"
+        ],
+        [
+          "KTTB",
+          "RKY"
+        ],
+        [
+          "ECR",
+          "BRC"
+        ],
+        []
+      ]
+    }
+  ]
+}
